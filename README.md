@@ -45,7 +45,6 @@ I'm looking for a 2027 end-of-studies internship (PFE) in AI engineering, DevOps
 | Project | Overview | Core technologies |
 | :--- | :--- | :--- |
 | **[High Skills Academy](https://github.com/adambsr/High-Skills-Academy)** | Training management platform with role-based workspaces, assessments, payments, mobile access and AI-assisted learning features. | React, TypeScript, Node.js, Express, MongoDB, Gemini, Docker |
-| **[Personal Expense Manager](https://github.com/adambsr/personal-expense-manager)** | Personal finance application with transaction management, categories and cash-flow dashboards. | React, TypeScript, Express, PostgreSQL, Prisma |
 | **[MSK-Academy](https://github.com/adambsr/MSK-Academy)** | E-learning platform frontend development. | Angular, TypeScript, .NET, SQL Server |
 | **[Event-Planner](https://github.com/adambsr/Event-Planner)** | Event management application with registration, search and administration. | Laravel, PHP, MySQL |
 
