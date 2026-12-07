@@ -38,16 +38,14 @@ I'm looking for a 2027 end-of-studies internship (PFE) in AI engineering, DevOps
 | Project | Overview | Core technologies |
 | :--- | :--- | :--- |
 | **[SmartCampus AI](https://github.com/adambsr/SmartCampus-AI)** | Ongoing academic project exploring AI-powered university guidance, RAG and agent workflows. | Python, LLMs, LangGraph, PostgreSQL, pgvector |
-| **[StockIQ](https://github.com/Sheshz/inventory-management-system)** | Collaborative inventory and warehouse management project, with a focus on cloud infrastructure, CI/CD and deployment automation. | Docker, Kubernetes, Helm, Terraform, GCP, GitLab CI/CD |
-| **[High Skills Academy](https://github.com/adambsr/High-Skills-Academy)** | Training management platform with role-based workspaces, assessments, payments, mobile access and AI-assisted learning features. | React, TypeScript, Node.js, Express, MongoDB, Gemini, Docker |
+| **[StockIQ](https://github.com/Sheshz/inventory-management-system)** | Ongoing collaborative academic project focused on cloud infrastructure, CI/CD and deployment automation for an inventory and warehouse management application. | Docker, Kubernetes, Helm, Terraform, GCP, GitLab CI/CD |
 
 ### Full-Stack & Web Development
 
 | Project | Overview | Core technologies |
 | :--- | :--- | :--- |
-| **[Sney3i](https://github.com/adambsr/Sney3i)** | Marketplace connecting customers with local home-service professionals across Tunisia. | Angular, NestJS, TypeScript, PostgreSQL, Docker |
+| **[High Skills Academy](https://github.com/adambsr/High-Skills-Academy)** | Training management platform with role-based workspaces, assessments, payments, mobile access and AI-assisted learning features. | React, TypeScript, Node.js, Express, MongoDB, Gemini, Docker |
 | **[Personal Expense Manager](https://github.com/adambsr/personal-expense-manager)** | Personal finance application with transaction management, categories and cash-flow dashboards. | React, TypeScript, Express, PostgreSQL, Prisma |
-| **[MonResto](https://github.com/adambsr/MonResto)** | Restaurant management platform with menus, orders and role-based administration. | ASP.NET Core, Blazor, SQL Server |
 | **[MSK-Academy](https://github.com/adambsr/MSK-Academy)** | E-learning platform frontend development. | Angular, TypeScript, .NET, SQL Server |
 | **[Event-Planner](https://github.com/adambsr/Event-Planner)** | Event management application with registration, search and administration. | Laravel, PHP, MySQL |
 
@@ -85,6 +83,8 @@ I'm looking for a 2027 end-of-studies internship (PFE) in AI engineering, DevOps
 
 | Certification | Issuer | Year |
 | :--- | :--- | :--- |
+| IBM SkillsBuild Data Analytics Certificate | IBM | 2026 |
+| AWS Cloud Practitioner – Certification Preparation | Amazon Web Services (AWS) | 2026 |
 | CCNA 1: Introduction to Networks | Cisco Networking Academy | 2025 |
 | Security, Compliance, and Identity Fundamentals (SC-900) | Microsoft | 2023 |
 | Azure Fundamentals (AZ-900) | Microsoft | 2023 |
